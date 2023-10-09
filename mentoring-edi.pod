@@ -1,79 +1,20 @@
-# ## ### Welcome to the lena wiki!
-  1.   
-    
-	<head>
-		<meta charset="utf-8">
-		<title>Barbearia Alura</title>
-		<link rel="stylesheet" type="text/css" href="reset.css">
-		<link rel="stylesheet" type="text/css" href="style-home.css">
-	</head>
-	
-	<body>
-		<header>
-			<div class="caixa">
-				<h1>
-					<img src="logo.png">
-				</h1>
 
-				<nav>
-					<ul>
-						<li><a href="index.html">Home</a></li>
-						<li><a href="produtos.html">Produtos</a></li>
-						<li><a href="contato.html">Contato</a></li>
-					</ul>
-				</nav>
-			</div>
-		</header>
-		
-		<main>
-			<img class="banner" src="banner.jpg">
-			<div class="principal">
-				
-				<h2 class="text-align-center">Sobre a Barbearia Alura</h2>
 
-				<p> Localizada no coração da cidade a <strong>Barbearia Alura</strong> traz para o mercado o que há de melhor para o seu cabelo e barba. Fundada em 2019, a Barbearia Alura já é destaque na cidade e conquista novos clientes a cada dia.</p>
-
-				<p class="missao"><em>Nossa missão é: <strong>"Proporcionar auto-estima e qualidade de vida aos clientes"</strong>.</em></p>
-
-				<p>Oferecemos profissionais experientes e antenados às mudanças no mundo da moda. O atendimento possui padrão de excelência e agilidade, garantin</p>
-			</div>
-
-			<div class="beneficios">
-				<h3 class="text-align-center">Benefícios:</h3>
-
-				<ul>
-					<li class="itens">Atendimento aos clientes</li>
-					<li class="itens">Espaco diferenciado</li>
-					<li class="itens">Localisacão</li>
-					<li class="itens">Profissionais qualificados</li>
-				</ul>
-
-				<img src="beneficios.jpg" class="imagemBeneficios">
-			</div>
-		</main>
-
-		<footer>
-			<img src="logo-branco.png">
-			<p class="copyright">&copy; Copyright Barbearia Alura - 2020</p>
-		</footer>
-	</body>	
-</html>## ### 
 
 
   
    DOCTYPE html>
 <html lang="pt-br">
 <head>
-	<meta charset="utf-8">
+
 	<title> Home - mentoring edi </title>
 	<link rel="stylesheet" type="text/css" href="reset.css">
 	<link rel="stylesheet" type="text/css" href="style.css">
 </head>
 <body>
 	<header>
-		<div class="caixa">
-			<h1>
-				<img src="logo.png">
+		<div class="caixa">      
+                     <h1>  <img src=". src/imagens/header-logo black.png' =head1 =head2 =head3 =head1 
 			</h1>
 
 			<nav>
@@ -92,19 +33,144 @@
 				<h2>mentorias</h2>
 				<img src="mentorias.jpg">
 				<p class="home-descricao"> Ajudamos você a ser sua melhor versão.</p>
-				<p class="home"> </p>
+				<p class="home"> </p>    <p> você nos tem na palma de sua mão <strong>mentoring edi </strong> te ajudamos voce a se tornar sua melhor versão , para conseguir viver a vida que sempre sonhou.  Fundada em 2023 , a mentoring edi  tem compromisso serio so com o seu cliente, e conquista mais por onde passa .</p>
+
+    <p id="missao"><em>Nossa missão é: <strong>"Proporcionar a vida que sempre quiseram atravez de ensinamentos dado aos clientes"</strong>.</em>
+    </p>
+
+    <p>Oferecemos profissionais com otimas experiencias. O atendimento
+        possui padrão de excelência e agilidade, qualidade e satisfação dos nossos clientes.</p>
+</div>
+
+<div class="beneficios">
+    <h3 class="titulo-centralizado">Benefícios</h3>
+
+    <ul>
+        <li class="itens">Atendimento aos clientes</li>
+        <li class="itens">mentorias diferenciadas</li>
+        <li class="itens">facil acesso</li>
+        <li class="itens">Profissionais experientes</li>
+    </ul>
+    <img src="photo-1503951914875-452162b0f3f1.png" class="imagemphoto">
+</div>
 			</li>
 			<li>
 				<h2></h2>
 				<img src="barba.jpg">
-				<p class="produto-descricao">.</p>
+				<p class="produto-descricao"> Que tal se tornar sua melhor versão? com a ajuda de nossas mentorias você pode conquistar isso.</p>
 				<p class="produto-preco"> </p>
 			</li>
 			<li>
 				<h2> </h2>
 				<img src=".jpg">
-				<p class=-descricao"></p>
-				<p class="</p>
+				<p class=-"contato"> </p>
+				<p class="</p><!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title> Contato - Barbearia Alura</title>
+
+        <link rel="stylesheet" href="reset.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <div class="caixa">
+                <h1> <img src="logo.png" alt="logo da Barbearia Alura"> </h1>
+
+                <nav>
+                    <ul>
+                        <li><a href="Index.html">Home</a></li>
+                        <li><a href="produtos.html">Produtos </a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <form>
+                <label for="Nome e sobrenome">Nome e sobrenome</label>
+                <input type="text" id="Nome e sobrenome" class="input-padrao" required>
+
+                <label for="Email">Email</label>
+                <input type="email" id="Email"class="input-padrao" required placeholder="seuemail@dominio.com">
+
+                <label for="Telefone">Telefone</label>
+                <input type="tel" id="Telefone"class="input-padrao" required placeholder="(XX) XXXXX-XXXX">
+
+                <label for="Mensagem">Mensagem</label>
+                <textarea cols="70" rows="10" id="Mensagem"class="input-padrao" required> </textarea>
+
+                <fieldset>
+                    <legend>Como prefere o nosso contato?</legend>
+                    <label for="radio-email"><input type="radio" name="contato" value="email" id="radio-email">Email</label>
+
+                    <label for="radio-telefone"><input type="radio" name="contato" value="telefone" id="radio-telefone">Telefone</label>
+
+                    <label for="radio-whatsapp"><input type="radio" name="contato" value="whatsapp" id="radio-whatsapp" checked>WhatsApp</label>
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Qual horário prefere ser atendido?</legend>
+                    <select>
+                        <option>Manhã</option>
+                        <option>Tarde</option>
+                        <option>Noite</option>
+                    </select>
+                </fieldset>
+
+                <label class="checkbox"><input type="checkbox"checked>Gostaria de receber nossas novidades por email?</label>
+
+                <input type="submit" value="Enviar formulário" class="enviar">
+
+            </form>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Dia</th>
+                        <th>Horário</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Segunda </td>
+                        <td>8h ~ 20h</td>
+                    </tr>
+                    <tr>
+                       <td>terça</td>
+                       <td>8h ~ 20h</td>   
+                    </tr>
+                    <tr>
+                        <td>Quarta</td>
+                        <td>8h ~ 20h</td>
+                    </tr>
+                    <tr>
+                       <td>Quinta</td>
+                       <td>8h ~20h</td>
+                   </tr>
+                   <tr>
+                      <td> Sabado</td>
+                      <td>8h ~14h</td>
+                   </tr>
+                   <tr>
+                        <td>Sexta</td>
+                        <td>8h ~ 20h</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </main>
+
+                <footer>
+            <img src="logo-branco.png" alt="mentoring edi">
+            <p class="copyright">&copy; Copyright mentoring edi  - 2023</p>
+        </footer>
+    </body>
+</html>
 			</li>
 		</ul>
 	</main>
