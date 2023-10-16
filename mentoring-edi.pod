@@ -1,4 +1,4 @@
-
+=head1 =head2 =head2 =head3 =head1 
 
 
 
@@ -29,7 +29,82 @@
 
 	<main>
 		<ul class="home">
-			<li>
+			<li><!DOCTYPE html> 
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF8">
+        <meta name="viweport" content="width=device-width"><!-- uma forma de adaptar o site á largura do celular-->
+        <title> Mentoring edi </title>
+        <link rel="stylesheet" href="reset.css">
+        <link rel="stylesheet" href="style.css"> 
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet"> 
+        
+
+    </head>
+    <body>
+        <header>
+            <div class="caixa">
+                <h1><img src="logo.png" alt="Logo da mentoring edi "></h1> <!--alt é usada para a descrição da imagem para uma maior acessabilidade --> 
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="produtos.html">Produtos</a></li>
+                        <li><a href="contatos.html">Contatos</a></li>
+                    </ul>
+                </nav>	
+            </div>
+        </header>
+        <img class="banner" src="banner.jpg">
+        <main>
+            <section class="apresentação">
+              
+                <H2 class="titulo-principal"> Sobre mentoring edi </H2>
+                <img src="estudos.jpg" class="estudos" alt=" estudos de um mentor">
+
+                <P> Na palma da sua mão <strong>mentoring edi </strong> traz para o mercado as melhores mentorias , com parceria ao nosso cliente. Fundada em 2023, a Mentoring edi se dedica para ajudar o cliente da melhor maneira posivel.<p>
+
+                <p id="missão" ><em>Nossa missão é: <strong>"Proporcionar a vida que sempre sonharam  aos clientes"</strong>.</em> </p>
+            
+                <p>Oferecemos profissionais experientes com estudo renomados . O atendimento possui padrão de excelência e agilidade, garantindo qualidade e satisfação dos nossos clientes. </P>
+            </section>    
+        
+            <section class="mapa">
+                <h3 class="titulo-principal">Nossa empresa </h3>
+                <p>Nossa empresa pode ser encontrada em todas as redes sociais </p>
+                <div class="mapa-conteudo">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d2819.4997902249356!2d-46.63193439129506!3d-23.588602665911818!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1salura%20s%C3%A3o%20paulo!5e0!3m2!1spt-PT!2spt!4v1653672162664!5m2!1spt-PT!2spt" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </section>
+        
+
+                
+
+            <section class="beneficios">      
+
+                <h3 class="titulo-principal">Beneficios</h3>
+                <div class="conteudo-beneficios">
+                    <ul class="lista-beneficios">
+                        <li class="itens">Atendimento aos clientes</li>
+                        <li class="itens">mentorias diferenciadas</li>
+                        <li class="itens">redes sociais </li>
+                        <li class="itens">Profissionais Qualificados</li>
+                        <li class="itens">Pontualidade</li>
+                        <li class="itens">facil acesso</li>
+                    </ul><img src="beneficios.jpg" class="imgbeneficios"><!--quando se usa inline block qualquer espaço conta sendo é assim é precicos que os códigos precisem ficar do lado do outro para que eles possam ser mostrado do lado-->
+                </div>
+                <div class="video">
+                     <iframe width="100%" height="315" src="https://www.youtube.com/embed/wcVVXUV0YUY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <img src="logo-branco.png" alt="Logo da Barbearia">
+            <p class="copyright">&copy; Copright Barbearia Alura - 2019</p>
+        
+        </footer>
+    </body>
+    
+</html>=head1 =head2 =head3 
 				<h2>mentorias</h2>
 				<img src="mentorias.jpg">
 				<p class="home-descricao"> Ajudamos você a ser sua melhor versão.</p>
