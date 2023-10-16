@@ -199,12 +199,12 @@
                        <td>8h ~20h</td>
                    </tr>
                    <tr>
-                      <td> Sabado</td>
-                      <td>8h ~14h</td>
+                      <td> Sexta</td>
+                      <td>8h ~20h</td>
                    </tr>
                    <tr>
-                        <td>Sexta</td>
-                        <td>8h ~ 20h</td>
+                        <td>Sabao</td>
+                        <td>8h ~ 14h</td>
                     </tr>
                 </tbody>
             </table>
