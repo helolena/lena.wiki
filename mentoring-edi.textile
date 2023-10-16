@@ -44,7 +44,7 @@
     <body>
         <header>
             <div class="caixa">
-                <h1><img src="logo.png" alt="Logo da mentoring edi "></h1> <!--alt é usada para a descrição da imagem para uma maior acessabilidade --> 
+                <h1><img src="logo.png" alt=" mentoring edi "></h1> <!--alt é usada para a descrição da imagem para uma maior acessabilidade --> 
                 <nav>
                     <ul>
                         <li><a href="index.html">Home</a></li>
@@ -79,35 +79,7 @@
 
                 
 
-            <section class="beneficios">      
-
-                <h3 class="titulo-principal">Beneficios</h3>
-                <div class="conteudo-beneficios">
-                    <ul class="lista-beneficios">
-                        <li class="itens">Atendimento aos clientes</li>
-                        <li class="itens">mentorias diferenciadas</li>
-                        <li class="itens">redes sociais </li>
-                        <li class="itens">Profissionais Qualificados</li>
-                        <li class="itens">Pontualidade</li>
-                        <li class="itens">facil acesso</li>
-                    </ul><img src="beneficios.jpg" class="imgbeneficios"><!--quando se usa inline block qualquer espaço conta sendo é assim é precicos que os códigos precisem ficar do lado do outro para que eles possam ser mostrado do lado-->
-                </div>
-                <div class="video">
-                     <iframe width="100%" height="315" src="https://www.youtube.com/embed/wcVVXUV0YUY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                </div>
-            </section>
-        </main>
-        <footer>
-            <img src="logo-branco.png" alt="Logo da Barbearia">
-            <p class="copyright">&copy; Copright Barbearia Alura - 2019</p>
-        
-        </footer>
-    </body>
-    
-</html>=head1 =head2 =head3 
-				<h2>mentorias</h2>
-				<img src="mentorias.jpg">
-				<p class="home-descricao"> Ajudamos você a ser sua melhor versão.</p>
+            r versão.</p>
 				<p class="home"> </p>    <p> você nos tem na palma de sua mão <strong>mentoring edi </strong> te ajudamos voce a se tornar sua melhor versão , para conseguir viver a vida que sempre sonhou.  Fundada em 2023 , a mentoring edi  tem compromisso serio so com o seu cliente, e conquista mais por onde passa .</p>
 
     <p id="missao"><em>Nossa missão é: <strong>"Proporcionar a vida que sempre quiseram atravez de ensinamentos dado aos clientes"</strong>.</em>
@@ -140,19 +112,18 @@
 				<img src=".jpg">
 				<p class=-"contato"> </p>
 				<p class="</p><!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
 <html>
     <head>
         <meta charset="UTF-8">
-        <title> Contato - Barbearia Alura</title>
+        <title> Contato - mentoring edi</title>
 
         <link rel="stylesheet" href="reset.css">
         <link rel="stylesheet" href="style.css">
     </head>
-
-    <body>
-        <header>
-            <div class="caixa">
-                <h1> <img src="logo.png" alt="logo da Barbearia Alura"> </h1>
+                <h1> <img src="logo.png" alt="mentoring edi"> </h1>
 
                 <nav>
                     <ul>
