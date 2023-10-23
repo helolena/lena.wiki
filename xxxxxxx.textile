@@ -1,7 +1,7 @@
 # ## ### Welcome to the lena wiki!
   1.   
 
-  DOCYPE html> 
+  DOCYPE html>   
 < html lang=" pt-br" 
  < head> mentoring edi </head>
   <body> 
@@ -11,7 +11,7 @@
     < h1> 
      < img src=" logo.png">
     <h1/> 
-    <nav> home produtos contatos <nav/>
+    <nav> home produtos contatos<nav/>
        <div/>
     <header/> 
    < main> 
@@ -47,9 +47,9 @@
 	<main>
 		<ul class="home">
 			<li>
-				<h2>mentorias</h2>
+				<h2>mentorias </h2>
 				<img src="mentorias.jpg">
-				<p class="home-descricao"> Ajudamos você a ser sua melhor versão.</p>
+				<p class="home-descricao"> Ajudamos você a ser sua melhor versão. </p>
 				<p class="home"> </p>
 			</li>
 			<li>
@@ -61,7 +61,7 @@
 			<li>
 				<h2> </h2>
 				<img src=".jpg">
-				<p class=-descricao"></p>
+				<p class=-descricao">  </p>
 				<p class="</p>
 			</li>
 		</ul>
