@@ -19,7 +19,7 @@
     <body>
         <header>
             <div class="caixa">
-                <h1><img src="logo.png" alt=" mentoring edi "></h1> <!--alt é usada para a descrição da imagem para uma maior acessabilidade --> 
+                <h1><img src="logo.png" alt=" HOME"></h1> <!--alt é usada para a descrição da imagem para uma maior acessabilidade --> 
                 <nav>
                     <ul>
                         <li><a href="index.html">Home</a></li>
