@@ -1,0 +1,58 @@
+DOCTYPE! html>
+
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Produtos - Mentoring Edi</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat&display=swap" rel="stylesheet">
+  </head>
+
+  <body>
+    <header>
+      <div class="caixa">
+        <h1><img src="logo.png" alt="PRODUTOS"></h1>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </nav> 
+      </div>
+    </header>
+
+    <main>
+      <section class="produtos">
+        <ul class="lista-produtos">
+          <li>
+            <h2 class="titulo-principal">Mentorias</h2>
+            <img src="mentorias.jpg" alt="Mentorias Pessoal">
+            <p class="produto-descricao"> Online ou Presencial.</p>
+            <p class="produto-preco">R$30,00 a hora</p>
+          </li>
+          <li>
+            <h2 class="titulo-principal">Mentorias</h2>
+            <img src="Mentorias.jpg" alt="Mentorias Profissional">
+            <p class="produto-descricao"> Online ou Presencial.</p>
+            <p class="produto-preco">R$40,00 a hora</p>
+          </li>
+          <li>
+            <h2 class="titulo-principal"> Mentorias</h2>
+            <img src="outras mentorias.jpg" alt="Outras Mentorias">
+            <p class="produto-descricao"> Online ou Preencial.</p>
+            <p class="produto-preco">R$30,00 a R$80,00 variando de acordo com o assunto.</p>
+          </li>
+        </ul>
+  </section>
+     
+    </main>
+
+    <footer>
+      <img src="logo-branco.png" alt="Logotipo Mentoring Edi">
+      <p class="copyright">&copy; Copyright Mentoring Edi - 2023</p>
+    </footer>
+  </body>
+</html>
